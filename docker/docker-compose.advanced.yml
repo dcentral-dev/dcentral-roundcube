@@ -1,0 +1,12 @@
+version: '3.8'
+
+services:
+  dcentral-roundcube:
+    build: ..
+    image: dcentral-roundcube:latest
+    container_name: dcentral-roundcube-advanced
+    ports:
+      - "8080:8080"
+    environment:
+      - LOG_LEVEL=info
+    # Add lab-specific configuration
